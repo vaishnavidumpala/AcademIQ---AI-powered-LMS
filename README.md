@@ -77,19 +77,5 @@ npm install
 ```bash
 npm run dev
 ```
----
-
-## 👨‍💻 Team
-
-* J. Nihaarika
-* Nishka Agarwal
-* Dumpala Vaishnavi
-
----
-
-## 🎓 Institution
-
-CVR College of Engineering
-Department of Information Technology
 
 
